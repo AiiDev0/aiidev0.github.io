@@ -20,7 +20,7 @@ Portafolio estático en HTML + Tailwind CSS (CDN) + Vanilla JS.
 1. **Workflow Core** → Añadir screenshots reales:
    - `assets/capturas/workflow-editor.png` (lienzo con nodos)
    - `assets/capturas/workflow-dashboard.png` (historial de ejecuciones)
-2. **Workflow Core** → Reemplazar `https://workflowcore.aibersondev.cv` por la URL real cuando despliegues.
+2. **Workflow Core** → Reemplazar `https://workflow.aibersondev.cv` por la URL real cuando despliegues.
 3. **Workflow Core** → Reemplazar el placeholder de Open Graph (`og:image`) cuando tengas screenshot.
 
 ## Deploy
