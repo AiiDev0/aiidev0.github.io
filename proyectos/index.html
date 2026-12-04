@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Proyectos de Aiberson Montilla: Workflow Core, Booking-Core, Monolith-Core, Envy-Core, Stale-Core y TicketBot Core.">
+    <meta property="og:title" content="Proyectos | Aiberson">
+    <meta property="og:description" content="Plataformas SaaS, frameworks y herramientas backend construidas por Aiberson Montilla.">
     <title>Proyectos | Aiberson</title>
     <link rel="icon" type="image/png" href="../assets/favicon.png">
-    <script src="https://tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -17,7 +19,7 @@
             }
         }
     </script>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="bg-dark text-gray-100 font-sans antialiased overflow-x-hidden relative flex flex-col min-h-screen">
@@ -36,15 +38,16 @@
     <div class="max-w-5xl mx-auto px-6 relative z-10 pt-32 pb-20 flex-grow w-full">
         <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Mis Proyectos</h1>
         <p class="text-gray-400 mb-12 text-lg">Plataformas SaaS, frameworks y herramientas backend que he construido.</p>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
+            <!-- WORKFLOW CORE (DESTACADO) -->
             <div class="project-card-featured p-8 flex flex-col justify-between group md:col-span-2">
                 <div>
                     <div class="flex items-center justify-between mb-4">
                         <div class="text-3xl font-mono text-accent font-bold">&lt;/&gt;</div>
                         <span class="text-xs font-mono px-3 py-1 rounded-full bg-accent/20 text-accent border border-accent/30">
-                            Proyecto Estrella · SaaS
+                            ⭐ Proyecto Estrella · SaaS
                         </span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-bold mb-2 group-hover:text-accent transition-colors">Workflow Core</h3>
@@ -55,24 +58,27 @@
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div class="flex flex-wrap gap-2 font-mono text-xs text-accent">
                         <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">React</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">React Flow</span>
                         <span class="px-2 py-1 bg-accent/10 rounded">Fastify</span>
                         <span class="px-2 py-1 bg-accent/10 rounded">PostgreSQL</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Drizzle ORM</span>
                         <span class="px-2 py-1 bg-accent/10 rounded">Redis / BullMQ</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">QuickJS</span>
                         <span class="px-2 py-1 bg-accent/10 rounded">Docker</span>
                     </div>
                     <div class="flex items-center gap-4">
-                        <a href="https://aibersondev.cv" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-accent hover:underline">
+                        <a href="https://workflowcore.aibersondev.cv" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-accent hover:underline">
                             Demo en vivo ↗
                         </a>
                         <a href="../proyecto-workflow-core/index.html" class="text-sm font-semibold text-gray-200 hover:text-white flex items-center gap-2 transition-colors">
-                            Ver detalles del proyecto
-                            <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            Ver detalles
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                         </a>
                     </div>
                 </div>
             </div>
 
+            <!-- BOOKING-CORE -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Booking-Core</h3>
@@ -87,11 +93,13 @@
                         <span class="px-2 py-1 bg-accent/10 rounded">Tailwind</span>
                     </div>
                     <a href="../proyecto-booking-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        Ver detalles
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
+
+            <!-- MONOLITH DASHBOARD -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Monolith Dashboard</h3>
@@ -106,12 +114,13 @@
                         <span class="px-2 py-1 bg-accent/10 rounded">Tailwind</span>
                     </div>
                     <a href="../proyecto-monolith-dashboard/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        Ver detalles
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
 
+            <!-- MONOLITH-CORE -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Monolith-Core</h3>
@@ -126,12 +135,13 @@
                         <span class="px-2 py-1 bg-accent/10 rounded">Express</span>
                     </div>
                     <a href="../proyecto-monolith-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        Ver detalles
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
 
+            <!-- ENVY-CORE -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Envy-Core</h3>
@@ -146,12 +156,13 @@
                         <span class="px-2 py-1 bg-accent/10 rounded">CLI</span>
                     </div>
                     <a href="../proyecto-envy-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        Ver detalles
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
 
+            <!-- STALE-CORE -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Stale-Core</h3>
@@ -166,12 +177,13 @@
                         <span class="px-2 py-1 bg-accent/10 rounded">CLI</span>
                     </div>
                     <a href="../proyecto-stale-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        Ver detalles
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
 
+            <!-- TICKETBOT CORE -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">TicketBot Core</h3>
@@ -185,9 +197,9 @@
                         <span class="px-2 py-1 bg-accent/10 rounded">Discord.js</span>
                         <span class="px-2 py-1 bg-accent/10 rounded">MongoDB</span>
                     </div>
-                    <a href="../proyecto-ticketbot-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    <a href="../proyecto-ticketbot/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
+                        Ver detalles
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>

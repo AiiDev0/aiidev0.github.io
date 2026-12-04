@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Workflow Core: Plataforma SaaS de automatización visual No-Code/Low-Code multi-tenant construida por Aiberson Montilla.">
+    <meta name="description" content="Workflow Core: Plataforma SaaS de automatización visual No-Code/Low-Code multi-tenant. Editor de grafos con React Flow, colas asíncronas con BullMQ, sandbox QuickJS y encriptación AES-256.">
+    <meta property="og:title" content="Workflow Core | Aiberson">
+    <meta property="og:description" content="Plataforma SaaS de automatización visual No-Code/Low-Code multi-tenant. Construida con TypeScript, React Flow, Fastify, PostgreSQL, Redis y BullMQ.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://aibersondev.cv/assets/capturas/workflow-editor.png">
     <title>Workflow Core | Aiberson</title>
     <link rel="icon" type="image/png" href="../assets/favicon.png">
-        <script src="https://tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -17,7 +21,7 @@
             }
         }
     </script>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="bg-dark text-gray-100 font-sans antialiased overflow-x-hidden relative flex flex-col min-h-screen">
@@ -27,60 +31,68 @@
         <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
             <a href="../index.html" class="text-xl font-bold font-mono text-accent">AM<span class="text-gray-100">.dev</span></a>
             <div class="flex gap-6 text-sm font-medium">
-                <a href="../proyectos/index.html" class="hover:text-accent transition-colors">← Volver a Proyectos</a>
+                <a href="../proyectos/index.html" class="hover:text-accent transition-colors">Proyectos</a>
+                <a href="../contacto/index.html" class="hover:text-accent transition-colors">Contacto</a>
             </div>
         </div>
     </nav>
 
-    <div class="max-w-4xl mx-auto px-6 relative z-10 pt-32 pb-20 flex-grow w-full">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-mono mb-6">
-            Proyecto Estrella · SaaS Multi-Tenant
+    <div class="max-w-5xl mx-auto px-6 relative z-10 pt-32 pb-20 flex-grow w-full">
+        <!-- Hero -->
+        <div class="mb-12">
+            <a href="../proyectos/index.html" class="text-sm text-gray-400 hover:text-accent transition-colors flex items-center gap-2 mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Volver a proyectos
+            </a>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-mono mb-4">
+                ⭐ Proyecto Estrella · SaaS Multi-Tenant
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4">⚡ Workflow Core</h1>
+            <p class="text-xl text-gray-400 max-w-3xl">
+                Plataforma SaaS de automatización visual No-Code/Low-Code para empresas. Conecta aplicaciones, ejecuta flujos complejos de forma asíncrona y escala operaciones con aislamiento total de datos.
+            </p>
         </div>
 
-        <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Workflow Core</h1>
-        <p class="text-xl text-gray-300 mb-8 leading-relaxed">
-            Plataforma SaaS de automatización visual No-Code/Low-Code diseñada para conectar aplicaciones, ejecutar flujos complejos de forma asíncrona y escalar operaciones empresariales con aislamiento total de datos.
-        </p>
-
-        <div class="flex flex-wrap gap-3 font-mono text-sm text-accent mb-12">
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">TypeScript</span>
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">React + React Flow</span>
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">Fastify</span>
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">PostgreSQL + Drizzle</span>
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">Redis + BullMQ</span>
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">QuickJS Sandbox</span>
-            <span class="px-3 py-1.5 bg-accent/10 rounded border border-accent/20">Docker</span>
+        <!-- Galería de Capturas -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+            <div class="project-card p-2">
+                <img src="../assets/capturas/workflow-editor.png" alt="Editor Visual de Workflow Core" class="rounded-xl w-full h-auto object-cover" onerror="this.style.display='none'">
+            </div>
+            <div class="project-card p-2">
+                <img src="../assets/capturas/workflow-dashboard.png" alt="Dashboard de Workflow Core" class="rounded-xl w-full h-auto object-cover" onerror="this.style.display='none'">
+            </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">
-            <div class="bg-card border border-border rounded-xl p-6">
-                <h3 class="text-lg font-bold text-white mb-2">Editor Visual en Tiempo Real</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Lienzo interactivo con React Flow, ramificación condicional IF, sub-flujos recursivos protegidos, historial de versiones y monitoreo nodo por nodo vía WebSockets (Socket.io).
-                </p>
+        <!-- Características -->
+        <div class="bg-[#0f0f13] border border-border rounded-2xl p-8 md:p-10 mb-12 shadow-2xl">
+            <h2 class="text-2xl font-bold mb-8 font-mono text-accent flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                Características Principales
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <ul class="space-y-4 text-gray-300 text-sm">
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Editor Visual en Tiempo Real:</strong> Lienzo interactivo con React Flow, arrastrar y soltar nodos, ramificación condicional IF y ejecución en vivo con WebSockets.</div></li>
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Motor de Ejecución Distribuido:</strong> Colas asíncronas con BullMQ y Redis, reintentos automáticos, tareas programadas con CRON y sub-flujos.</div></li>
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Sandbox Seguro para Código de Usuario:</strong> Ejecución de JavaScript en QuickJS (WASM) con límites de memoria/CPU, sin acceso a process, require ni red.</div></li>
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Seguridad de Grado Bancario:</strong> Bóveda de credenciales encriptada con AES-256-GCM y aislamiento multi-tenant por Workspace.</div></li>
+                </ul>
+                <ul class="space-y-4 text-gray-300 text-sm">
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Integraciones Nativas con IA:</strong> Nodos para OpenAI, OpenRouter, DeepSeek, extracción estructurada en JSON y memoria conversacional.</div></li>
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Conectores Empresariales:</strong> Google Sheets (OAuth2), Telegram, HTTP REST, Webhooks públicos con rate limiting y variables globales.</div></li>
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Roles y Gestión de Equipos:</strong> Invitaciones por correo, roles jerárquicos (Owner, Admin, Editor, Viewer) y auditoría de cambios.</div></li>
+                    <li class="flex items-start gap-3"><span class="text-accent mt-0.5">✦</span><div><strong class="text-white">Observabilidad:</strong> Healthchecks, logs estructurados con requestId, panel de colas en vivo y alertas automáticas a Telegram.</div></li>
+                </ul>
             </div>
 
-            <div class="bg-card border border-border rounded-xl p-6">
-                <h3 class="text-lg font-bold text-white mb-2">Seguridad y Aislamiento Real</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Bóveda de credenciales encriptada con AES-256-GCM, ejecución de código JavaScript del usuario dentro de un sandbox QuickJS (WASM) con límites de memoria/CPU y protección SSRF contra redes internas.
-                </p>
-            </div>
-
-            <div class="bg-card border border-border rounded-xl p-6">
-                <h3 class="text-lg font-bold text-white mb-2">Motor Distribuido y Resiliente</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Procesamiento asíncrono con BullMQ y Redis, webhooks síncronos (?wait=true) y asíncronos, tareas programadas con CRON y control atómico de cuotas mensuales por plan.
-                </p>
-            </div>
-
-            <div class="bg-card border border-border rounded-xl p-6">
-                <h3 class="text-lg font-bold text-white mb-2">IA e Integraciones Nativas</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Nodos nativos para LLMs (OpenAI, OpenRouter, DeepSeek), extracción estructurada en JSON, memoria conversacional aislada por workspace, Google Sheets (OAuth2), Telegram y HTTP REST.
+            <div class="mt-8 pt-6 border-t border-border">
+                <p class="text-xs text-gray-500 font-mono">
+                    // Arquitectura: Monorepo TypeScript · React + React Flow · Fastify · PostgreSQL + Drizzle · Redis + BullMQ · QuickJS · Docker
                 </p>
             </div>
         </div>
+
+        <!-- Arquitectura del Sistema -->
         <div class="bg-card border border-border rounded-xl p-8 mb-12">
             <h2 class="text-2xl font-bold text-white mb-4">Arquitectura del Sistema</h2>
             <ul class="space-y-3 text-gray-300 text-sm">
@@ -97,20 +109,16 @@
                     <span><strong>Despliegue listo para producción:</strong> Contenedores Docker optimizados multi-stage, healthchecks de disponibilidad y pruebas automatizadas de integración y estrés.</span>
                 </li>
             </ul>
-            <div class="mt-6 pt-5 border-t border-border">
-                <p class="text-xs text-gray-500 font-mono">
-                    // Stack: TypeScript + React + React Flow + Fastify + PostgreSQL + Drizzle ORM + Redis + BullMQ + QuickJS
-                </p>
-            </div>
         </div>
 
+        <!-- Botones de Acción -->
         <div class="text-center bg-card border border-border rounded-2xl p-10">
             <h3 class="text-2xl font-bold mb-2">¿Quieres probar Workflow Core en vivo?</h3>
             <p class="text-gray-400 mb-6">Crea tu espacio de trabajo gratuito y arma tu primera automatización en minutos.</p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="https://aibersondev.cv" target="_blank" rel="noopener noreferrer" class="bg-accent hover:bg-violet-500 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="https://workflowcore.aibersondev.cv" target="_blank" rel="noopener noreferrer" class="bg-accent hover:bg-violet-500 text-white px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
                     Abrir Plataforma en Vivo
-                    <svg xmlns="http://w3.org" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                 </a>
                 <a href="../contacto/index.html" class="bg-dark border border-border hover:border-accent text-gray-200 px-6 py-3 rounded-lg font-semibold transition-colors inline-flex items-center justify-center">
                     Contactar para Proyecto Similar
