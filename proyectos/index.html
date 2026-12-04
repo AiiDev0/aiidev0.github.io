@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyectos de Aiberson Montilla: Workflow Core, Booking-Core, Monolith-Core, Envy-Core, Stale-Core y TicketBot Core.">
     <title>Proyectos | Aiberson</title>
     <link rel="icon" type="image/png" href="../assets/favicon.png">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -16,7 +17,7 @@
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="bg-dark text-gray-100 font-sans antialiased overflow-x-hidden relative flex flex-col min-h-screen">
@@ -34,124 +35,46 @@
 
     <div class="max-w-5xl mx-auto px-6 relative z-10 pt-32 pb-20 flex-grow w-full">
         <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Mis Proyectos</h1>
-        <p class="text-gray-400 mb-12 text-lg">Herramientas y sistemas que he construido.</p>
+        <p class="text-gray-400 mb-12 text-lg">Plataformas SaaS, frameworks y herramientas backend que he construido.</p>
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            
-            <!-- CARD 1: TicketBot Core -->
-            <div class="project-card p-8 flex flex-col justify-between group">
-                <div>
-                    <div class="text-4xl mb-4">🎫</div>
-                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">TicketBot Core</h3>
-                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
-                        Sistema profesional de tickets para Discord. Incluye panel interactivo, prioridades, transcripts HTML, calificaciones de staff y automatizaciones.
-                    </p>
-                </div>
-                <div>
-                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
-                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">Discord.js</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">MongoDB</span>
-                    </div>
-                    <a href="../proyecto-ticketbot/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                    </a>
-                </div>
-            </div>
 
-            <!-- CARD 2: Envy-Core -->
-            <div class="project-card p-8 flex flex-col justify-between group">
+            <div class="project-card-featured p-8 flex flex-col justify-between group md:col-span-2">
                 <div>
-                    <div class="text-4xl mb-4">🛡️</div>
-                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Envy-Core</h3>
-                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
-                        Suite de seguridad para variables de entorno en Node.js. Validación de tipos, auditoría de secretos, encriptación AES-256 y bloqueo de producción.
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="text-3xl font-mono text-accent font-bold">&lt;/&gt;</div>
+                        <span class="text-xs font-mono px-3 py-1 rounded-full bg-accent/20 text-accent border border-accent/30">
+                            Proyecto Estrella · SaaS
+                        </span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-bold mb-2 group-hover:text-accent transition-colors">Workflow Core</h3>
+                    <p class="text-gray-300 text-sm md:text-base mb-6 max-w-3xl">
+                        Plataforma SaaS de automatización visual No-Code/Low-Code multi-tenant. Editor de grafos en tiempo real con React Flow, colas distribuidas con BullMQ y Redis, ejecución aislada en sandbox QuickJS, bóveda cifrada AES-256-GCM e integraciones nativas con IA, Google Sheets, Telegram y Webhooks.
                     </p>
                 </div>
-                <div>
-                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex flex-wrap gap-2 font-mono text-xs text-accent">
                         <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">CLI</span>
-                    </div>
-                    <a href="../proyecto-envy-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- CARD 3: Stale-Core -->
-            <div class="project-card p-8 flex flex-col justify-between group">
-                <div>
-                    <div class="text-4xl mb-4">🛠️</div>
-                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Stale-Core</h3>
-                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
-                        Gestor de dependencias para Node.js. Detecta paquetes obsoletos, analiza licencias, genera reportes y te avisa de riesgos de seguridad.
-                    </p>
-                </div>
-                <div>
-                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
-                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">CLI</span>
-                    </div>
-                    <a href="../proyecto-stale-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- CARD 4: Monolith-Core -->
-            <div class="project-card p-8 flex flex-col justify-between group">
-                <div>
-                    <div class="text-4xl mb-4">🏗️</div>
-                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Monolith-Core</h3>
-                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
-                        Framework definitivo para APIs. Genera Swagger, tests, servidores mock, SDKs, Dockerfiles y diagramas visuales automáticamente.
-                    </p>
-                </div>
-                <div>
-                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
-                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">Express</span>
-                    </div>
-                    <a href="../proyecto-monolith-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- CARD 5: Monolith Dashboard -->
-            <div class="project-card p-8 flex flex-col justify-between group">
-                <div>
-                    <div class="text-4xl mb-4">📊</div>
-                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Monolith Dashboard</h3>
-                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
-                        Plataforma web para analizar tu API. Pega tu código, sube un archivo o conecta con GitHub. Genera Swagger, tests y exporta a GitHub Gists.
-                    </p>
-                </div>
-                <div>
-                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
-                        <span class="px-2 py-1 bg-accent/10 rounded">Next.js</span>
                         <span class="px-2 py-1 bg-accent/10 rounded">React</span>
-                        <span class="px-2 py-1 bg-accent/10 rounded">Tailwind</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Fastify</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">PostgreSQL</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Redis / BullMQ</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Docker</span>
                     </div>
-                    <a href="../proyecto-monolith-dashboard/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
-                        Ver detalles del proyecto 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                    </a>
+                    <div class="flex items-center gap-4">
+                        <a href="https://aibersondev.cv" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-accent hover:underline">
+                            Demo en vivo ↗
+                        </a>
+                        <a href="../proyecto-workflow-core/index.html" class="text-sm font-semibold text-gray-200 hover:text-white flex items-center gap-2 transition-colors">
+                            Ver detalles del proyecto
+                            <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
                 </div>
             </div>
 
-            <!-- CARD 6: Booking-Core -->
             <div class="project-card p-8 flex flex-col justify-between group">
                 <div>
-                    <div class="text-4xl mb-4">📅</div>
                     <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Booking-Core</h3>
                     <p class="text-gray-400 text-sm mb-6 line-clamp-3">
                         SaaS de gestión de citas para negocios. Páginas públicas de reserva, panel de administración, cancelación por correo, límites de plan y diseño 100% responsive.
@@ -165,7 +88,106 @@
                     </div>
                     <a href="../proyecto-booking-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
                         Ver detalles del proyecto 
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="project-card p-8 flex flex-col justify-between group">
+                <div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Monolith Dashboard</h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                        Plataforma web para analizar tu API. Pega tu código, sube un archivo o conecta con GitHub. Genera Swagger, tests y exporta a GitHub Gists.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
+                        <span class="px-2 py-1 bg-accent/10 rounded">Next.js</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">React</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Tailwind</span>
+                    </div>
+                    <a href="../proyecto-monolith-dashboard/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
+                        Ver detalles del proyecto 
+                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card p-8 flex flex-col justify-between group">
+                <div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Monolith-Core</h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                        Framework definitivo para APIs. Genera Swagger, tests, servidores mock, SDKs, Dockerfiles y diagramas visuales automáticamente.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
+                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Express</span>
+                    </div>
+                    <a href="../proyecto-monolith-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
+                        Ver detalles del proyecto 
+                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card p-8 flex flex-col justify-between group">
+                <div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Envy-Core</h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                        Suite de seguridad para variables de entorno en Node.js. Validación de tipos, auditoría de secretos, encriptación AES-256 y bloqueo de producción.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
+                        <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">CLI</span>
+                    </div>
+                    <a href="../proyecto-envy-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
+                        Ver detalles del proyecto 
+                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card p-8 flex flex-col justify-between group">
+                <div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">Stale-Core</h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                        Gestor de dependencias para Node.js. Detecta paquetes obsoletos, analiza licencias, genera reportes y te avisa de riesgos de seguridad.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
+                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">TypeScript</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">CLI</span>
+                    </div>
+                    <a href="../proyecto-stale-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
+                        Ver detalles del proyecto 
+                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card p-8 flex flex-col justify-between group">
+                <div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-accent transition-colors">TicketBot Core</h3>
+                    <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                        Sistema profesional de tickets para Discord. Incluye panel interactivo, prioridades, transcripts HTML, calificaciones de staff y automatizaciones.
+                    </p>
+                </div>
+                <div>
+                    <div class="flex gap-2 font-mono text-xs text-accent mb-6">
+                        <span class="px-2 py-1 bg-accent/10 rounded">Node.js</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">Discord.js</span>
+                        <span class="px-2 py-1 bg-accent/10 rounded">MongoDB</span>
+                    </div>
+                    <a href="../proyecto-ticketbot-core/index.html" class="text-sm font-semibold text-gray-300 hover:text-white flex items-center gap-2 transition-colors">
+                        Ver detalles del proyecto 
+                        <svg xmlns="http://w3.org" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
                 </div>
             </div>
@@ -173,9 +195,9 @@
         </div>
     </div>
 
-    <footer class="w-full py-8 border-t border-border bg-[#0a0a0c]/50 backdrop-blur-sm relative z-10 mt-auto">
-        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-            <p>&copy; 2026 Aiberson Montilla. Todos los derechos reservados.</p>
+    <footer class="border-t border-border py-10 px-6 bg-dark/50 relative z-10 text-gray-400 text-sm">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>© 2026 Aiberson Montilla. Todos los derechos reservados.</div>
             <div class="flex gap-6">
                 <a href="../privacidad/index.html" class="hover:text-accent transition-colors">Privacidad</a>
                 <a href="../contacto/index.html" class="hover:text-accent transition-colors">Contacto</a>
